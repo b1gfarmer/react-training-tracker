@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  padding: 40px;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.form {
+  display: flex;
+  gap: 45px;
+  margin-bottom: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+}
+
+label {
+  margin-bottom: 10px;
+}
+
+.field input {
+  padding: 16px 20px;
+  border-radius: 8px;
+  border: 1px solid #000; 
+}
+
+button {
+  align-self: flex-end;
+  padding: 15px 28px;
+  cursor: pointer;
+  background-color: transparent;
+  border-radius: 5px;
+  margin-bottom: 3px;
+  border: 1px solid #000; 
+}
+
+.table {
+  border: 1px solid #000; 
+  border-radius: 20px;
+}
+
+.table-header,
+.table-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 80px;
+  padding: 25px 30px;
+}
+
