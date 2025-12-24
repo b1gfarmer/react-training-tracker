@@ -1,16 +1,45 @@
-# React + Vite
+# Training Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Приложение для учёта тренировок и прогулок за неделю, реализованное на React.
 
-Currently, two official plugins are available:
+## Особенности
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Добавление данных о дате и пройденных километрах
+- Данные автоматически сортируются по дате (новые сверху)
+- Если дата уже есть, километры суммируются
+- Удаление записи одним кликом (✘)
+- Данные выводятся в общей таблице
 
-## React Compiler
+## Скриншоты
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Интерфейс](./assets/steps.png)
 
-## Expanding the ESLint configuration
+## Как запустить проект
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Клонируйте репозиторий:
+
+   ```bash
+   git clone https://github.com/b1gfarmer/react-training-tracker.git
+   ```
+3. Перейдите в папку проекта:
+
+   ```bash
+   cd react-training-tracker
+   ```
+4. Установите зависимости:
+
+   ```bash
+   yarn
+   ```
+5. Запустите dev-сервер:
+
+   ```bash
+   yarn dev
+   ```
+6. Откройте браузер по адресу, который покажет Vite (обычно [http://localhost:5173](http://localhost:5173))
+
+## Стек технологий
+
+* React
+* Vite
+* HTML / CSS / JS
